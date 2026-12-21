@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { margin: 0; width: 322px; padding: 18px; color: #172646; background: #f3f6fb; font: 14px/1.45 system-ui, sans-serif; }
+h1 { margin: 0 0 16px; font-size: 19px; line-height: 1.15; }
+label { display: block; margin-bottom: 5px; font-weight: 600; }
+input, button { width: 100%; padding: 9px 10px; border-radius: 8px; font: inherit; }
+input { background: white; border: 1px solid #aebbd0; }
+button { margin: 12px 0; border: 0; background: #1b55b8; color: white; font-weight: 650; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+output { display: block; min-height: 40px; }

@@ -1,0 +1,5 @@
+{
+  "headers": {"X-Api-Key": "{api_key}"},
+  "body": {"model": "{model}", "question": "{prompt}", "instructions": "{system}"},
+  "response_path": "data.answers.0.text"
+}
